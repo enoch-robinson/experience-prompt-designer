@@ -1,8 +1,20 @@
 # Prompt craft: detail that makes the design buildable
 
-Use detail to carry decisions from the brief to the implementation. Develop the defining view and its changes before expanding the rest of the prompt. A compact narrative can work for one view or motion study; use sections when a builder needs to find steps, contracts, or acceptance criteria quickly.
+Use detail to carry decisions from the brief to the implementation. Develop the defining view and its changes before expanding the rest of the prompt.
+
+Consider a compact narrative when one defining view or a short sequence carries the experience. Establish the atmosphere through the focal object and its surroundings, then place the actual labels, values, and controls where they appear. Follow the user's action or the next scripted beat through its visible changes and settled state. Close with the implementation constraints and observable checks needed to preserve the result.
+
+Use short connected paragraphs when they help the reader. Use sections instead when several workflows, failure paths, or technical contracts need to be easy to find. Follow the requested language and format; compactness is not a word limit or a reason to omit a material state.
 
 - **Frame the view.** Start with what the viewer notices first, where it sits, and what supports it. Name the layers, alignments, spacing, or proportions that make the composition recognizable, then describe how typography, palette, material, and imagery reinforce it. Use exact values, project tokens, or relative rules for details that change the result. Identify material proposals as proposals; when a reference is incomplete, separate inferred choices from what it shows.
+
+  For the defining view, use these cues selectively. Specify a detail when two plausible interpretations would materially change the hierarchy, legibility, or character of the result.
+
+  - **Type and numbers:** Define the relative scale and weight of titles, body text, and labels; specify line height, tracking, or tabular numerals when they affect wrapping, rhythm, or alignment.
+  - **Light and material:** Name where light falls, which edges or surfaces it reveals, and where texture stops so that content stays readable.
+  - **Spacing and alignment:** Identify the shared edge, baseline, gap, or inset that holds the composition together, and which relationship must survive when space is tight.
+  - **Small components:** When a badge, status mark, icon, or tooltip carries meaning, specify what it shows, where it sits, and how it changes in the relevant state.
+
 - **Put actual content in the frame.** Write the heading, main action, and representative labels or values where they appear. Use enough distinct examples to show hierarchy, formatting, and meaningful variation; keep values consistent across states. Give a secondary detail such as a badge, tooltip, or focus cue a concrete shape and role when it supports the experience. Add specificity to the requested experience rather than adding features.
 - **Trace what changes.** Name what moves or stays fixed and how visible content is retained, replaced, or restored. When motion defines the result, give the direction and properties, duration or progress range, easing or following behavior, and key overlaps or holds. Use scroll progress or input-relative rules for user-driven motion when fixed durations would misrepresent it.
 - **State the constraints that affect the build.** Make the deliverable and its boundaries explicit: for example, scripted pointer versus real input, sample versus persisted data, or live preview versus deterministic capture. Specify baseline behavior and what to inspect at the defining moments. Leave interchangeable implementation choices open unless one affects the intended experience or a confirmed constraint.
