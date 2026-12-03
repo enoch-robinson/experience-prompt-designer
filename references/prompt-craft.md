@@ -19,6 +19,14 @@ Use short connected paragraphs when they help the reader. Use sections instead w
 - **Trace what changes.** Name what moves or stays fixed and how visible content is retained, replaced, or restored. When motion defines the result, give the direction and properties, duration or progress range, easing or following behavior, and key overlaps or holds. Use scroll progress or input-relative rules for user-driven motion when fixed durations would misrepresent it.
 - **State the constraints that affect the build.** Make the deliverable and its boundaries explicit: for example, scripted pointer versus real input, sample versus persisted data, or live preview versus deterministic capture. Specify baseline behavior and what to inspect at the defining moments. Leave interchangeable implementation choices open unless one affects the intended experience or a confirmed constraint.
 
+## What under-specified looks like
+
+Compare this vague brief with the calibration example below:
+
+> Create a reel for a tide archive. Show two stations. The user selects one and a chart appears with readings.
+
+It names the deliverable but leaves the frame, visual hierarchy, timing, data, capture contract, and reduced-motion outcome unspecified. A builder could produce dozens of different results without deviating from it. The calibration example below shows the same scene resolved to the detail needed to build once and check the result.
+
 ## Calibration example: a scripted tide-archive reel
 
 This example shows the density of decisions for one view. Its dimensions, palette, motion, and recording contract are specific to this fictional brief.
