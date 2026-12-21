@@ -1,6 +1,6 @@
 # Motion math
 
-Choose the model by the relationship to input. For a dragged handle or scrubber, map input directly; give lag to a trailing detail, not to the user's grip. For scripted playback use absolute time when seeking must be repeatable.
+Map a dragged handle or scrubber directly to input; reserve lag for trailing details. Use a timed transition for a fixed-duration change, a spring when release velocity matters, and an absolute time function for repeatable seeking without history.
 
 ## Mapping and local influence
 
@@ -17,6 +17,6 @@ function follow(current, target, dt, h) {
 }
 ```
 
-At a fixed target, half the error remains after `h`. Try `h = 0.06` for a decorative follower; reduce it if reversals feel detached. Compare equal elapsed times at different refresh rates. Snap within a visually negligible tolerance and stop updating when idle.
+At a fixed target, half the error remains after `h`. Try `h = 0.06` for a decorative follower; reduce it if reversals feel detached. For many followers sharing `dt` and `h`, compute the blend factor once per frame. Compare equal elapsed times at different refresh rates. Snap within a visually negligible tolerance and stop updating when idle.
 
 If momentum matters, preserve both position and velocity on retargeting. Use an existing spring solver or a stable bounded-step integrator. For mass `m` and stiffness `k`, damping near `2 * sqrt(k * m)` is a starting point for a critically damped linear spring. Reduce damping only for deliberate overshoot. Test reversal at peak speed, interruption, and resume after a long pause. History-dependent motion needs replay from known state for deterministic capture.

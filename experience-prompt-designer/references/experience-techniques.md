@@ -1,19 +1,22 @@
 # Experience techniques
 
-Choose technology to preserve the intended relationship. For example, if a rim light must follow a changing silhouette, one distance field could drive both. Compare it with a simpler path and recommend one approach that fits the project. Add dependencies only for capabilities worth their cost.
+Start with the simplest mechanism in the existing stack that preserves the defining relationship. A fixed dial can use ordinary pointer input even when its face is rendered in 3D. Add spatial picking only if the hit depends on scene geometry.
+
+- Prefer a native control, layout rule, or direct mapping from input or time. Add measurement, retained state, or simulation only for a result the simpler path cannot reproduce.
+- Before accelerating work, remove unnecessary updates, reuse unchanged results, and limit the affected objects or pixels. Justify a new dependency, worker, or rendering pass by a required capability or measured bottleneck, including its setup and transfer costs.
 
 Apply the interaction, fallback, and verification principles across platforms. Browser APIs, DOM, and CSS below are Web examples. For a native app, use its existing layout, rendering, input, focus, and accessibility systems. If the platform is open, describe the behavior independently of any proposed stack.
 
 ## Select implementation guidance
 
-Read only the notes that address a defining challenge. Combine them if their responsibilities differ. Bring the relevant mechanism, adjustable values, failure behavior, and diagnostic check into the prompt itself. The implementer should not need these files.
+Read only notes that address a defining challenge. Recommend one path in the prompt, not a menu of technologies. Include the mechanism, tuning rule, fallback, and a check that would expose a lost interaction or visual detail. Name the condition for a more complex path only when it could change the decision.
 
 - [Motion math](techniques/motion-math.md): following, local influence, inertia, springs, or time-based interpolation.
 - [CSS and browser APIs](techniques/css-browser.md): DOM reveals, responsive components, reversible transitions, and direct manipulation.
 - [SVG and Canvas](techniques/svg-canvas.md): curves, traced paths, waveforms, repeated marks, and procedural textures.
 - [Three.js](techniques/threejs.md): 3D framing, material response, picking, repeated geometry, and scene resources.
 - [Shaders](techniques/shaders.md): distance fields, displacement, refraction, and surface shading.
-- [Rendering performance](techniques/rendering-performance.md): costly continuous updates, high pixel counts, or performance-sensitive capture.
+- [Rendering performance](techniques/rendering-performance.md): input lag, frame pacing, idle work, high pixel counts, or performance-sensitive capture.
 
 ## Choose by experience goal
 
