@@ -1,6 +1,8 @@
 # Experience techniques
 
-Start with what the audience must perceive or do. Explore whether an available technique offers a more convincing result: a single distance field might drive both a changing silhouette and its rim light. Compare it with a simpler path. Recommend one approach that fits the project and explain what it preserves. Add dependencies only for capabilities worth their cost.
+Choose technology to preserve the intended relationship. For example, if a rim light must follow a changing silhouette, one distance field could drive both. Compare it with a simpler path and recommend one approach that fits the project. Add dependencies only for capabilities worth their cost.
+
+Apply the interaction, fallback, and verification principles across platforms. Browser APIs, DOM, and CSS below are Web examples. For a native app, use its existing layout, rendering, input, focus, and accessibility systems. If the platform is open, describe the behavior independently of any proposed stack.
 
 ## Select implementation guidance
 
@@ -65,8 +67,8 @@ Make repeated capture yield the intended same visual state for the same requeste
 
 ## Cross-cutting constraints
 
-- **Compatibility:** Establish target browsers and devices before prescribing a browser feature. Check current first-party documentation and compatibility information, plus installed versions and project configuration when relevant; feature-detect where possible and specify the baseline. Do not infer current support from this reference. Obtain user agreement before relying on experimental or unstable features, and identify the consequences and fallback.
-- **Real interaction:** Keep controls and meaningful content in semantic HTML, with labels, keyboard operation, visible focus, and appropriate focus management. When a dismissal, navigation, view change, or refresh removes the focused control, specify where focus returns—a destination that supports the next task—and name a fallback if that destination is no longer present. Visual layers must not intercept or obscure interaction. A scripted reel or a canvas rendering does not establish that interaction works.
+- **Compatibility:** Check relevant target devices, platform versions, project configuration, and current first-party compatibility information before relying on a version-sensitive feature. Feature-detect where possible and specify the baseline. Obtain user agreement before relying on experimental or unstable features, and identify the consequences and fallback.
+- **Real interaction:** Use platform-standard controls and accessibility semantics (semantic HTML on the Web), with labels, keyboard operation where applicable, visible focus, and appropriate focus management. When a dismissal, navigation, view change, or refresh removes the focused control, specify where focus returns—a destination that supports the next task—and name a fallback if that destination is no longer present. Visual layers must not intercept or obscure interaction. A scripted reel or a canvas rendering does not establish that interaction works.
 - **Motion and control:** Honor reduced-motion preferences with an alternative that preserves essential information and any required interaction. Match it to the medium: a finished still may suit an autoplay reel, while an interactive product still needs usable feedback. Provide pause or stop controls when needed for moving or auto-updating content; test interruption and resumption where applicable.
 
 - **Rendering cost:** `transform` and `opacity` can sometimes be composited, but do not guarantee compositor-only rendering or smoothness. Large layers, blending, filters, and surrounding work still cost resources. Profile the actual implementation and target hardware; avoid prescribing optimization hints without evidence.
