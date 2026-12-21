@@ -1,6 +1,6 @@
 ---
 name: experience-prompt-designer
-description: Generate, refine, or evaluate prompts for product reels, interactive prototypes, marketing pages, and production interfaces. Use when the user wants an executable design-and-implementation prompt, not merely a request to implement an interface.
+description: Use when the user asks to create, refine, extend, or review a design-and-implementation prompt for a product demo, motion study, interactive prototype, marketing page, or production interface. Turn the intended experience into concrete visual decisions, behavior, constraints, and acceptance criteria. Skip requests for implementation alone.
 references:
   - references/product-reel.md
   - references/interactive-prototype.md
@@ -12,30 +12,32 @@ references:
 
 # Experience prompt designer
 
-Turn a user's idea or draft into an executable creative brief. Preserve the user's intent while making the experience, behavior, constraints, and completion criteria clear. Deliver a prompt, not an implementation, unless the user also requests implementation.
+## 1. Frame the request
 
-## 1. Identify the task
+Choose the task from what the user wants back: **generate** a prompt from an idea, **refine** a draft while preserving effective decisions, **extend** only the requested part, or **evaluate** without rewriting. Apply every step and check within that scope.
 
-- Choose **generate** for a new idea, **refine** for a draft, **evaluate** for a critique without rewriting, or **extend** for a requested part. Follow the user's requested scope and format.
-- Establish the audience, objective, deliverable, scope, existing constraints, and what success means. Distinguish a scripted demonstration from a working interactive product. Gauge the intended expressive intensity from the medium and the user. An understated experience can still be distinctive through composition, material, interaction, or content rhythm.
-- When an existing project or reference is in scope, inspect the relevant design, stack, assets, and behavior before prescribing changes. Treat references as evidence, not permission to copy proprietary assets or invent unseen details.
-- After identifying the task, read the applicable references before generating, refining, extending, or evaluating a prompt. Select references for each material part of the deliverable:
+Start from the user's words. Identify the audience, what they should notice, feel, or be able to do, and what would show that the experience works. Preserve tone and imagery that carry meaning. Use a design term only when it makes the user's meaning more precise.
+
+When an existing project or reference is in scope, inspect the relevant design, stack, assets, and behavior. Treat references as evidence, not permission to copy proprietary assets or invent unseen details.
+
+- Separate the goal from the proposed means. Honor explicit choices. For a tentative solution, assess what problem it solves and whether it would deliver the intended experience. Surface a trade-off only when it changes the brief.
+- If the user only rules something out, preserve the exclusion without inferring a preferred alternative. When invited to design, distinguish your proposed solution from the user's requirements.
+- If plausible readings would change the deliverable (such as a scripted demo versus a working interaction), use context to distinguish them. If a consequential choice remains unresolved, briefly explain the difference and ask a focused question before deciding. This also applies to scope, core workflow, compatibility, security, and external cost. Continue independent work.
+
+Keep the feature scope tight and develop the experience within it generously. When asked to design, take the initiative on reversible creative decisions rather than asking the user to supply the details. Label material assumptions. Never invent verified capabilities, assets, metrics, or research.
+
+**Define quality for this experience.** Decide what would make the biggest difference to this audience and how someone could notice it. A viewer may need to grasp a transformation in one viewing; an operator may need to spot a discrepancy without losing their place. Use that priority to choose a direction, concentrate detail, and write an acceptance check.
+
+## 2. Select guidance
+
+- Before drafting or evaluating, read the references relevant to the requested work. For a local edit or review, load only guidance that could change that part:
   - [Product reel](references/product-reel.md): scripted demos, motion studies, capture, and looping.
   - [Interactive prototype](references/interactive-prototype.md): concept sites, marketing pages, and exploratory interactions.
   - [Production interface](references/production-interface.md): interfaces that process or persist real user data, or must meet production workflow requirements.
-- Read every applicable reference when a request combines these parts. If the deliverable type is materially unclear, clarify it or state the assumption before selecting references.
-- For open-ended visual direction when generating or refining, also read [visual direction](references/visual-direction.md) before choosing the composition. Use it to explore and select a whole-experience concept. Keep evaluation and narrowly scoped extensions within the user's requested scope.
-- For implementation-ready prompts or reviews of their specificity, read [prompt craft](references/prompt-craft.md). Use the example to calibrate detail, not as a style or feature preset.
-- When motion, rendering, responsive behavior, recording, or compatibility materially affects the experience, read [experience techniques](references/experience-techniques.md) after shaping the visual goal and before recommending an implementation.
-- For narrowly scoped refine or extend tasks—adjusting wording, adding a specified failure state, tweaking one interaction—skip visual-direction and experience-techniques unless the change affects the visual concept or a technical implementation choice.
-
-## 2. Resolve material uncertainty
-
-Separate user requirements from proposed features, known facts, and assumptions. Preserve explicitly requested scope. For features the user has not specified, choose the smallest set that demonstrates the core experience and mark additions as proposals.
-
-Ask concise questions before deciding when an unknown or proposed feature could materially change product direction, core workflow, scope, compatibility, security, or external cost. Prioritize the most consequential questions. Otherwise continue independent work.
-
-Make low-impact, reversible choices where needed, and label material assumptions. Never invent verified capabilities, assets, metrics, or research.
+- For mixed deliverables, apply each relevant reference to its part.
+- When inventing or deepening a design, use [visual direction](references/visual-direction.md) to explore ideas at the scale the user left open, from the whole composition to a single interaction. Preserve decisions already made.
+- For implementation-ready prompts or reviews of their specificity, read [prompt craft](references/prompt-craft.md). Use the examples to calibrate detail, not as style or feature presets.
+- When motion, input, rendering, latency, layout, capture, or compatibility shapes the result, read [experience techniques](references/experience-techniques.md) and the relevant specialist notes while exploring the design. Consider whether a capability of the existing stack enables a better idea before committing to a direction.
 
 ## 3. Shape the experience
 
@@ -50,35 +52,43 @@ Turn the chosen direction into an executable target: focal point and scale, hier
 **3. Interaction design**
 For each primary action, specify: starting state, trigger, immediate feedback, what changes or stays usable during the transition, and the settled result. Cover return, interruption, and recovery where they affect the workflow. Use plausible, internally consistent example content; label it as staged and distinguish simulated results from actual backend behavior.
 
-**4. Motion and implementation**
-Give motion a purpose: reveal causality, communicate state, or guide attention. For a central interaction in expressive work, describe trigger, sequence, direction and character of movement, and what remains still. Preserve object identity through reversals and interruptions. When compatibility, recording, or performance materially affects the experience, use [experience techniques](references/experience-techniques.md): state the technique, why it fits, its trade-offs, and a fallback. Verify time-sensitive API facts or disclose uncertainty. Honor existing dependencies.
+**4. Explain the mechanism**
+For each defining effect or interaction, put a workable implementation path in the prompt. Connect the input, data, or time source to the state or geometry it drives, then to the visible result. Specify the layers, mapping, units, limits, and reset behavior that determine the effect. For motion, name what moves, what stays fixed, and how interruption preserves continuity. A library name alone leaves the design unresolved.
 
-## 4. Choose detail and verify the brief
+Choose the simplest mechanism that preserves the result within the existing stack. Include a short formula or pseudocode when it resolves a hard part more precisely than prose. For ordinary UI, an explicit layout rule or state transition may suffice. Explain material costs, fallbacks, and trade-offs. Verify time-sensitive API facts or disclose uncertainty.
 
-Follow the requested depth. Otherwise default to a detail-rich prompt for implementation: make the defining view and its key changes concrete, then scale the remaining detail to the task. Use a lighter treatment for exploration.
+## 4. Deepen the design and verify the brief
 
-When an open visual choice materially affects the result, propose a concrete, reversible design value or a relative rule rather than leaving the choice implicit. Distinguish proposed values from measured references and confirmed requirements. Consolidate repeated requirements without losing constraints.
+Default to a detailed implementation brief. A short idea is not a request for a short answer. Use imagery to establish intent briefly, then spend the detail on what to build, how it works, and how to check it. In a scripted piece, pair each narrative beat with its rendering or timing instructions. Honor explicit limits on length, scope, format, or creative freedom.
+
+Once the basic experience works on paper, take another design pass. Find the moment that most deserves care. What could a skilled designer notice about this product that a competent but generic implementation would miss? Develop that observation into a distinctive choice, then carry it through the composition, the smallest telling details, and the user's next action. Write those decisions into the prompt itself. In a brief response, protect the strongest idea and its concrete expression first.
+
+**Resolve competing goals.** Protect correctness, safety, accessibility, and explicit constraints before polish or novelty. Within those bounds, favor the choice that best serves the priority identified above. If a convention gets in the way, preserve familiar behavior where it helps and explain any consequential departure; ask before changing an established workflow outside the authorized scope. A richly detailed prompt can describe a quiet interface.
+
+Make clear what the implementer must preserve and what can adapt. Give proposed values or relative rules where they help reproduce the design. Distinguish them from measured references and confirmed requirements.
 
 Include responsive behavior, accessibility, failure states, and acceptance criteria at the depth the deliverable requires. The applicable deliverable reference specifies the constraints; apply them here. Keep acceptance proportionate to the task. Report unavailable checks rather than implying they happened.
 
-For refinement, preserve effective details and existing constraints. Include consequential trade-offs in the prompt when they affect implementation.
+**Walk through the experience.** Mentally use or watch the draft at its intended pace with the actual labels, values, and transitions it describes. Where does attention go? At what point might someone hesitate, lose context, or have to wait? Follow the result through to the next action or final impression. Address the most consequential friction within scope. This walkthrough is a design review, not evidence of a working implementation.
 
-Before delivery, audit the draft internally:
+Compare the prompt with the original request: does it preserve the intended outcome and constraints, or has a guess become a requirement? Apply the relevant checks internally:
 
-1. **Visual specificity:** Can a builder picture the defining view from its focal point, hierarchy, and visual treatments? Apply the substitution test from [visual direction](references/visual-direction.md). If the brief still reads as generic after swapping product name and colors, strengthen one consequential composition or state decision. For expressive work, verify the concept shapes both the defining view and its most consequential next state: what draws the eye in each, what persists, and what visible change makes the new state legible.
+1. **Design character:** Can a builder picture the defining view and point to details that make it unmistakably suited to this product? For open-ended work, apply the substitution test from [visual direction](references/visual-direction.md). If the idea exists only in the introduction, strengthen the actual composition, content, or behavior. Check what draws the eye, what persists, and what makes the next state legible.
 2. **Layout precision:** Can a builder place the key elements and adapt their relationships at the relevant viewport sizes?
 3. **Component completeness:** Are the contents, controls, and applicable states of each key component specified?
 4. **Content realism:** Are representative labels and values plausible, consistent across states, and clearly identified if staged?
-5. **Interaction coverage:** Can every defining interaction or beat be traced from its trigger through feedback to a settled state, including applicable interruption, return, or recovery paths?
+5. **Interaction coverage:** Trace each requested action through feedback to its actual outcome, including applicable interruption, return, or recovery. For compound actions, check every step: clearing a field does not itself rerun a query.
 6. **Motion choreography:** Where motion matters, are the moving elements, start and end states, timing or progression, and key overlaps or holds reproducible? For an element whose appearance, disappearance, or replacement changes what the viewer understands or can do: is its visibility specified before the trigger, during the change, and once the transition settles?
-7. **Technical feasibility:** Does the brief fit the known stack, assets, data, and target environment? Are unconfirmed dependencies and applicable fallbacks explicit? Where relevant, do replay and capture requirements account for state history?
+7. **Reproducibility:** Mentally remove the metaphors and mood words. Can a builder still reproduce the defining effects and tell whether they work? Replace any remaining guesswork with a concrete mechanism, tuning rule, or observable check. In a review, identify the missing decision and its consequence instead.
+8. **Technical feasibility:** Does the brief fit the known stack, assets, data, and target environment? Are unconfirmed dependencies and applicable fallbacks explicit? Where relevant, do replay and capture requirements account for state history?
 
-Revise the draft to fix material gaps, vague wording, contradictory states, or incomplete sequences. Recheck the affected states and confirm the prompt still serves the user's objective with observable completion criteria. Replace generalities with observable decisions and remove repetition. Do not add prose merely to make the prompt look detailed. Keep the audit internal.
+When drafting, fix material gaps or contradictions and recheck affected states against the acceptance criteria. Stop when further edits would add repetition, arbitrary precision, or complexity without improving the experience or its reproducibility. When evaluating, report the gaps instead of revising.
 
 ## 5. Deliver
 
-For generation, refinement, or extension, deliver only the final self-contained prompt in one copyable fenced code block unless the user requests another format. Use a longer outer fence when the prompt itself contains fences. Include material assumptions and implementation constraints inside the prompt; keep the draft and audit internal. Ask before finalizing if a material decision requires user input, as described in [Resolve material uncertainty](#2-resolve-material-uncertainty).
+Use the user's language and requested format. Otherwise:
 
-For evaluation-only requests, report prioritized findings and their consequences rather than rewriting unless the user asks for a rewrite.
+- **Generate or refine:** Return the self-contained prompt. **Extend:** Return only the requested addition or replacement. Put the text in one copyable code block, using a longer outer fence for nested fences. Keep material assumptions, proposals, and implementation constraints identifiable inside the prompt, separate from confirmed intent.
+- **Evaluate:** Report prioritized findings and their consequences. Rewrite only if requested.
 
-Use the user's language unless they request another. A generated prompt is a proposal; do not claim the resulting implementation has been built or validated.
+For prompt-only work, omit process commentary and keep the audit internal. If the user also requests implementation, deliver the prompt and continue with the implementation. Report only work and checks actually performed.

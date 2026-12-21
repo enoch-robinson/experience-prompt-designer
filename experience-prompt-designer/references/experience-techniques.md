@@ -1,10 +1,27 @@
 # Experience techniques
 
-Use this reference when an experience depends on a material technical choice. Start with the ideal experience: identify what the audience must perceive or do, what must remain continuous, and the acceptable simpler experience. Then propose a mechanism only where it helps achieve that outcome. The options below are candidates, not a stack or style preset; combine them only when their responsibilities fit.
+Start with what the audience must perceive or do. Explore whether an available technique offers a more convincing result: a single distance field might drive both a changing silhouette and its rim light. Compare it with a simpler path. Recommend one approach that fits the project and explain what it preserves. Add dependencies only for capabilities worth their cost.
 
-For each material choice in a prompt, state the intended result, a suitable technique and why, the baseline and failure fallback, and an observable check. Respect the existing stack and user constraints. Select fonts, visual style, dependencies, and APIs for the brief, not by default; a library such as GSAP is an option only when its capabilities justify its cost and fit the project.
+## Select implementation guidance
+
+Read only the notes that address a defining challenge. Combine them if their responsibilities differ. Bring the relevant mechanism, adjustable values, failure behavior, and diagnostic check into the prompt itself. The implementer should not need these files.
+
+- [Motion math](techniques/motion-math.md): following, local influence, inertia, springs, or time-based interpolation.
+- [CSS and browser APIs](techniques/css-browser.md): DOM reveals, responsive components, reversible transitions, and direct manipulation.
+- [SVG and Canvas](techniques/svg-canvas.md): curves, traced paths, waveforms, repeated marks, and procedural textures.
+- [Three.js](techniques/threejs.md): 3D framing, material response, picking, repeated geometry, and scene resources.
+- [Shaders](techniques/shaders.md): distance fields, displacement, refraction, and surface shading.
+- [Rendering performance](techniques/rendering-performance.md): costly continuous updates, high pixel counts, or performance-sensitive capture.
 
 ## Choose by experience goal
+
+### Perceived speed and truthful progress
+
+Separate acknowledgement, readiness for the next action, and confirmed completion. Describe what responds immediately, what remains usable, and what evidence permits each status change. A transfer reaching 100% may still leave server processing pending.
+
+- **Options:** Keep prior content visible with an updating indicator, show local feedback while waiting, or reveal partial results when the data contract supports it. Use determinate progress only when the relevant total and completed work are known.
+- **Fit and fallback:** When progress is unknown, name the current operation. Keep pending results distinct from confirmed ones. Avoid holding usable content or controls behind a decorative transition.
+- **Verification:** Specify a slow response and a failure after acknowledgement. Check that feedback arrives before completion, usable actions remain available, and failure cannot appear as success. If speed is a target, identify the action and visible response to measure on the intended device; distinguish proposed targets from measured results.
 
 ### Continuous relationships
 
@@ -51,6 +68,6 @@ Make repeated capture yield the intended same visual state for the same requeste
 - **Compatibility:** Establish target browsers and devices before prescribing a browser feature. Check current first-party documentation and compatibility information, plus installed versions and project configuration when relevant; feature-detect where possible and specify the baseline. Do not infer current support from this reference. Obtain user agreement before relying on experimental or unstable features, and identify the consequences and fallback.
 - **Real interaction:** Keep controls and meaningful content in semantic HTML, with labels, keyboard operation, visible focus, and appropriate focus management. When a dismissal, navigation, view change, or refresh removes the focused control, specify where focus returns—a destination that supports the next task—and name a fallback if that destination is no longer present. Visual layers must not intercept or obscure interaction. A scripted reel or a canvas rendering does not establish that interaction works.
 - **Motion and control:** Honor reduced-motion preferences with an alternative that preserves essential information and any required interaction. Match it to the medium: a finished still may suit an autoplay reel, while an interactive product still needs usable feedback. Provide pause or stop controls when needed for moving or auto-updating content; test interruption and resumption where applicable.
-- **Effect mechanisms:** When an advanced effect is central, suggest a mechanism suited to it: semantic HTML and CSS for ordinary controls, SVG for drawn paths and gauges, Canvas 2D for many drawn elements, WebGL for pixel-level deformation or refraction, CSS 3D transforms for interface perspective. Explain the trade-offs, separate the required result from the suggestion, and include a fallback if the technique may be unavailable.
+
 - **Rendering cost:** `transform` and `opacity` can sometimes be composited, but do not guarantee compositor-only rendering or smoothness. Large layers, blending, filters, and surrounding work still cost resources. Profile the actual implementation and target hardware; avoid prescribing optimization hints without evidence.
 - **Prompt acceptance:** Require checks of the intended experience and its baseline or failure path, not just API availability. State the environment and any checks that could not be performed; a suggested technique is not evidence of compatibility, performance, or a working result.
