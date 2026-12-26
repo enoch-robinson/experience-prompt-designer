@@ -7,18 +7,9 @@ Start with the simplest mechanism in the existing stack that preserves the defin
 
 Apply the interaction, fallback, and verification principles across platforms. Browser APIs, DOM, and CSS below are Web examples. For a native app, use its existing layout, rendering, input, focus, and accessibility systems. If the platform is open, describe the behavior independently of any proposed stack.
 
-## Select implementation guidance
-
-Read only notes that address a defining challenge. Recommend one path in the prompt, not a menu of technologies. Include the mechanism, tuning rule, fallback, and a check that would expose a lost interaction or visual detail. Name the condition for a more complex path only when it could change the decision.
-
-- [Motion math](techniques/motion-math.md): following, local influence, inertia, springs, or time-based interpolation.
-- [CSS and browser APIs](techniques/css-browser.md): DOM reveals, responsive components, reversible transitions, and direct manipulation.
-- [SVG and Canvas](techniques/svg-canvas.md): curves, traced paths, waveforms, repeated marks, and procedural textures.
-- [Three.js](techniques/threejs.md): 3D framing, material response, picking, repeated geometry, and scene resources.
-- [Shaders](techniques/shaders.md): distance fields, displacement, refraction, and surface shading.
-- [Rendering performance](techniques/rendering-performance.md): input lag, frame pacing, idle work, high pixel counts, or performance-sensitive capture.
-
 ## Choose by experience goal
+
+Consult the relevant goal below. Recommend one path, a usable fallback, and a check that would expose a lost interaction or visual detail. Name the condition for a more complex path only when it could change the decision.
 
 ### Perceived speed and truthful progress
 
@@ -71,7 +62,7 @@ Make repeated capture yield the intended same visual state for the same requeste
 ## Cross-cutting constraints
 
 - **Compatibility:** Check relevant target devices, platform versions, project configuration, and current first-party compatibility information before relying on a version-sensitive feature. Feature-detect where possible and specify the baseline. Obtain user agreement before relying on experimental or unstable features, and identify the consequences and fallback.
-- **Real interaction:** Use platform-standard controls and accessibility semantics (semantic HTML on the Web), with labels, keyboard operation where applicable, visible focus, and appropriate focus management. When a dismissal, navigation, view change, or refresh removes the focused control, specify where focus returns—a destination that supports the next task—and name a fallback if that destination is no longer present. Visual layers must not intercept or obscure interaction. A scripted reel or a canvas rendering does not establish that interaction works.
+- **Real interaction:** Use platform-standard controls and accessibility semantics (semantic HTML on the Web), with labels, keyboard operation where applicable, visible focus, and appropriate focus management. Visual layers must not intercept or obscure interaction. A scripted reel or a canvas rendering does not establish that interaction works.
 - **Motion and control:** Honor reduced-motion preferences with an alternative that preserves essential information and any required interaction. Match it to the medium: a finished still may suit an autoplay reel, while an interactive product still needs usable feedback. Provide pause or stop controls when needed for moving or auto-updating content; test interruption and resumption where applicable.
 
 - **Rendering cost:** `transform` and `opacity` can sometimes be composited, but do not guarantee compositor-only rendering or smoothness. Large layers, blending, filters, and surrounding work still cost resources. Profile the actual implementation and target hardware; avoid prescribing optimization hints without evidence.

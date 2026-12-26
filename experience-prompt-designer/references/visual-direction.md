@@ -33,11 +33,4 @@ Look just before and after the obvious highlight. What tells someone where to ac
 
 Mentally remove the most conspicuous effect. If nothing of the idea survives, look for a stronger expression in the content, arrangement, or behavior. Keep effects that earn their place, especially when the effect itself is the subject.
 
-## Illustrative comparisons
-
-These show the level of decision, not templates to copy:
-
-- Instead of “make a document parser with a document and results”, make the source and extracted values one inspectable relationship: a selected passage and its corresponding field share a clear visual state, so the result can be traced to its source. The particular layout and treatment should follow the task.
-- Instead of “make an inventory page with three cards”, consider a workspace anchored on the selected item, where the current quantity, requested adjustment, and preview are aligned for comparison. Their calculation and units remain subject to the actual business contract; other structures may better suit a different workflow.
-
-A prompt is ready when its visual direction is specific enough to picture and implement without reducing the user's idea to generic adjectives, while leaving unimportant implementation choices open. Do not represent the proposed result as already built or visually validated.
+For instance, instead of “make an inventory page with three cards”, consider a workspace anchored on the selected item, where the current quantity, requested adjustment, and preview are aligned for comparison. Their calculation and units remain subject to the actual business contract; other structures may better suit a different workflow.
