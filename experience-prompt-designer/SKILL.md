@@ -20,6 +20,8 @@ Separate the intended experience from suggested means. Honor explicit choices, e
 - **Deepen** an existing concept through hierarchy, feedback, continuity, or tuning within the same workflow.
 - **Invent** where invited. Choose a coherent composition, interaction, or story grounded in what this audience needs to notice, feel, or do.
 
+**Calibrate detail to purpose.** Give a concept enough detail to judge the idea, an implementation enough to reproduce and check the behavior, and production work the relevant data, permissions, and recovery boundaries. Within that scope, spend detail on defining relationships and costly ambiguities; leave interchangeable choices open.
+
 Use the relevant project design, stack, assets, and behavior when in scope. References are evidence, not permission to copy assets or invent unseen details. Distinguish confirmed requirements and measurements from proposals and staged examples.
 
 ## 2. Resolve only blocking decisions
@@ -42,7 +44,7 @@ For self-contained wording, exclusions, consistency checks, and ordinary state c
 
 - [Visual direction](references/visual-direction.md): invent the composition or a distinctive behavior grounded in the subject.
 - [Interaction composition](references/interaction-composition.md): coordinate layered disclosure, objects changing form, linked views, phased activity, or different outcomes after returning.
-- [Prompt craft](references/prompt-craft.md): translate ambiguous qualities into observable cues, or choose the order and precision needed to convey a relationship.
+- [Prompt craft](references/prompt-craft.md): translate ambiguous qualities into observable cues, calibrate detail for the audience, or organize complex sections and exclusions.
 
 **Mechanism.** Start with the intended visible relationship, then consult the matching note if needed. Use native platform conventions for native apps; keep an open stack open.
 
@@ -66,7 +68,7 @@ For a new brief, open with the deliverable and a defining idea that guides later
 
 ## 5. Check scope and deliver
 
-Preserve effective structure when refining. Otherwise follow the reader's eye, the user's task, or the sequence of events. State shared rules once. Cut restatements; spend detail on decisions that change the experience or how to verify it.
+Preserve effective structure when refining. Otherwise follow the reader's eye or the user's task. State shared rules once.
 
 Check against the request. Prioritize correctness, safety, accessibility, and explicit constraints over novelty. Remove unrequested features, waits, and workflow changes. Keep interchangeable techniques optional. Require only the requested deliverables: a proposed stack, dependency, file format, or preview harness is a suggestion, not an extra condition of acceptance. Recheck only affected states after a correction.
 
@@ -74,4 +76,5 @@ Use the user's language and requested format. Otherwise:
 
 - **Evaluation:** Rank findings by consequence: **P1** wrong deliverable, broken hard constraint, or infeasible core behavior; **P2** material risk to experience, consistency, or verification; **P3** optional improvement. Cite the passage or omission, impact, and focused correction. Separate conditional risks from confirmed defects. Respect intentional latitude. Say when there is no material issue. Return findings only unless revision was requested.
 - **Draft:** Return the complete prompt or just the requested extension in one copyable code block, with a longer outer fence for nested fences. Keep the audit internal. For review plus revision, place findings before the block.
+- **Full prompt structure:** For layered or phased work, check that headings name the layers or phases and group each one's actions and feedback together. If the brief identifies several ways the experience could fail across those sections, give them a separate heading in the user's language (e.g. “不要做”). Move those exclusions there rather than repeating them. Keep a local restriction with its step. Skip extra headings for short edits or incompatible formats.
 - **Implementation:** After delivering the prompt, implement only if the surrounding request explicitly authorizes it now. Respect approval gates. Report only work and checks actually performed; a walkthrough is not validation of a working implementation.

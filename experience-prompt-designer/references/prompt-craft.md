@@ -1,8 +1,23 @@
 # Prompt craft: make the defining decision buildable
 
+## Choose the depth before the structure
+
+Ask what the recipient must be able to do with the prompt. The same subject can call for very different detail. For a ticket exchange, for example:
+
+- **Judge a concept or still:** Show how the original and proposed journeys can be compared at a glance. Describe the focal arrangement and representative content; leave the submission flow open.
+- **Build a prototype:** Trace one exchange through selection, price difference, confirmation, and the resulting ticket. Identify what is simulated. For a scripted demonstration, specify when those changes become visible and how long the comparison can be read instead of inventing extra controls.
+- **Specify production behavior:** Establish what confirms the exchange, which ticket remains valid while waiting, and how to recover if the answer is unknown. Flag missing business rules rather than deciding them by analogy.
+
+Within any one brief, vary the precision. A standard back icon may need only a name; whether Back discards a proposed exchange may need an explicit outcome. For a local change, follow only its immediate consequences. Under a length limit, cut routine styling and implementation suggestions before defining behavior or hard constraints.
+
 ## Choose the reading order
 
-Follow the path that makes the work easiest to picture. For a still, lead the eye from the focal relationship to supporting details. For a workflow, introduce an element when the user first needs it. For a timed sequence, put the image, copy, and feedback for one beat together. For direct manipulation, follow contact through release. Keep a local change local. Preserve a useful existing structure and the user's voice.
+Preserve a useful existing structure and the user's voice. For a still, lead the eye from the focal relationship to supporting details. For direct manipulation, follow contact through release. For longer journeys, let headings show where the reader is:
+
+- **Spatial layers:** Start with the persistent view, then name each deeper task and the return, e.g. “Route overview → Inspect a stop → Back to the route”. Introduce controls when first needed and say what remains available behind each layer.
+- **Interaction sequence:** Name the trigger, meaningful phases, and settled result, e.g. “Start transfer → Copy files → Verify receipt”. Keep each phase's imagery, copy, and feedback together rather than splitting them into component inventories.
+
+For mixed work, use the dominant path for headings and describe short sequences inside the relevant layer. A short edit needs no section scaffolding.
 
 State the required result first, then any proposed technique. Give a shared rule once and name local exceptions where they occur. For example, a color reserved for active controls can also appear in a finished illustration if those roles are clearly distinct.
 
@@ -29,7 +44,9 @@ A duration, frame rate, or library alone cannot establish those relationships. K
 
 ## Test a plausible shortcut
 
-Imagine a builder satisfying every noun in the brief while losing the experience. Could they animate two unrelated previews when one should become the other? Specify the missing correspondence. Add an explicit exclusion only if the shortcut remains likely and would defeat the intent. Preserve a user's exclusion on its own when they have not invited a substitute.
+Imagine a builder satisfying every noun in the brief while losing the experience. Could they animate two unrelated previews when one should become the other? Specify the missing correspondence first. Add an exclusion only when a likely shortcut would still defeat the intent. Preserve user-supplied exclusions without inventing substitutes.
+
+A restriction on one transition belongs there, even if other transitions have their own limits. When several risks cut across phases or views, collect them once under a short heading in the user's language, such as “Do not” or “不要做”. Name concrete mistakes: “Do not reset the selection when switching views” or “Do not mark a transfer complete on local submission.” Omit the section when there is no shared risk or the requested format precludes it. Avoid generic bans and negative restatements of every positive instruction.
 
 ## Optional calibration
 
