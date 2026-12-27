@@ -42,7 +42,7 @@ For self-contained wording, exclusions, consistency checks, and ordinary state c
 
 - [Visual direction](references/visual-direction.md): invent the composition or a distinctive behavior grounded in the subject.
 - [Interaction composition](references/interaction-composition.md): coordinate layered disclosure, objects changing form, linked views, phased activity, or different outcomes after returning.
-- [Prompt craft](references/prompt-craft.md): choose a readable order or level of detail when a builder could miss the intended relationship.
+- [Prompt craft](references/prompt-craft.md): translate ambiguous qualities into observable cues, or choose the order and precision needed to convey a relationship.
 
 **Mechanism.** Start with the intended visible relationship, then consult the matching note if needed. Use native platform conventions for native apps; keep an open stack open.
 
@@ -58,6 +58,7 @@ For self-contained wording, exclusions, consistency checks, and ordinary state c
 
 For a new brief, open with the deliverable and a defining idea that guides later choices: what the audience should see, understand, or change about the subject. In a review, find material gaps without redesigning. Use these questions internally, not as required headings:
 
+- **Translate intent into evidence:** When a subjective quality carries a design decision, keep the useful imagery and ground it in a state, behavior, or relationship the audience can observe. What would distinguish the intended experience from a plausible miss? Use that difference, not arbitrary numbers or technical jargon.
 - **View:** Which object or relationship leads, and what stays stable around it? Make the view reproducible through scale, placement, hierarchy, typography, color roles, imagery, and plausible content where they matter. In open work, let a detail of the subject carry the idea before adding a feature.
 - **Action:** Follow each requested trigger through immediate feedback to the settled result. What changed, what remains visible and usable, and what survives interruption, return, or recovery? Distinguish simulated feedback from confirmed results.
 - **Mechanism:** Connect input, events, data, or time to state or geometry. Describe related visual, textual, and control changes together, including essential units, timing, overlaps, limits, and reset. Pair scripted beats with their rendering instructions. Prefer the simplest workable rule in the existing stack; use a formula when clearer. Verify version-sensitive facts or disclose uncertainty.
