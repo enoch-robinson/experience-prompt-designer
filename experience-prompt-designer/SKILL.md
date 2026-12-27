@@ -38,7 +38,11 @@ For self-contained wording, exclusions, consistency checks, and ordinary state c
 - [Interactive prototype](references/interactive-prototype.md): concept sites, marketing pages, exploratory interactions, and simulation boundaries.
 - [Production interface](references/production-interface.md): operational workflows, real data, permissions, or failure recovery.
 
-**Design.** Use [visual direction](references/visual-direction.md) when the defining composition or interaction needs invention. Use [prompt craft](references/prompt-craft.md) when a builder could miss a defining detail and the right level of precision is unclear.
+**Design.** Choose by the decision still open:
+
+- [Visual direction](references/visual-direction.md): invent the composition or a distinctive behavior grounded in the subject.
+- [Interaction composition](references/interaction-composition.md): coordinate layered disclosure, objects changing form, linked views, phased activity, or different outcomes after returning.
+- [Prompt craft](references/prompt-craft.md): choose a readable order or level of detail when a builder could miss the intended relationship.
 
 **Mechanism.** Start with the intended visible relationship, then consult the matching note if needed. Use native platform conventions for native apps; keep an open stack open.
 
@@ -52,16 +56,18 @@ For self-contained wording, exclusions, consistency checks, and ordinary state c
 
 ## 4. Trace the experience
 
-For a new brief, open with the deliverable and the defining experience. Put the decisions in the prompt itself. In a review, use the same questions to find material gaps, not to redesign. Apply only the relevant parts:
+For a new brief, open with the deliverable and a defining idea that guides later choices: what the audience should see, understand, or change about the subject. In a review, find material gaps without redesigning. Use these questions internally, not as required headings:
 
-- **View:** What draws attention, what stays fixed, and which relationship makes this particular task clear? Make the defining view reproducible through scale, placement, hierarchy, typography, color roles, imagery, and plausible content where they matter. For open work, carry the strongest idea into a telling detail rather than adding a feature.
-- **Action:** Trace each requested trigger from initial state through immediate feedback to its actual outcome. Account for what remains visible and usable, including interruption, return, or recovery where consequential. Distinguish simulated feedback from confirmed results.
-- **Mechanism:** Connect input, data, or time to state or geometry and then to the visible result. Prefer the simplest workable rule in the existing stack. Specify essential units, limits, reset, timing, and overlaps. Pair scripted beats with their rendering instructions. Use a formula when clearer than prose. Verify version-sensitive facts or disclose uncertainty.
-- **Acceptance:** Walk through the defining moment with the actual labels, values, and timing. For a buildable brief, give an observable check that would catch a plausible failure. For a local edit, check the affected behavior internally unless the user needs an explicit test. For complex work, stress the relevant risks: responsive layout, alternative input, focus, reduced motion, missing assets, failure paths, or replay history. If a control disappears, identify a useful focus destination and fallback.
+- **View:** Which object or relationship leads, and what stays stable around it? Make the view reproducible through scale, placement, hierarchy, typography, color roles, imagery, and plausible content where they matter. In open work, let a detail of the subject carry the idea before adding a feature.
+- **Action:** Follow each requested trigger through immediate feedback to the settled result. What changed, what remains visible and usable, and what survives interruption, return, or recovery? Distinguish simulated feedback from confirmed results.
+- **Mechanism:** Connect input, events, data, or time to state or geometry. Describe related visual, textual, and control changes together, including essential units, timing, overlaps, limits, and reset. Pair scripted beats with their rendering instructions. Prefer the simplest workable rule in the existing stack; use a formula when clearer. Verify version-sensitive facts or disclose uncertainty.
+- **Acceptance:** Walk through the defining moment with actual labels, values, and timing. For a buildable brief, give an observable check that catches a plausible failure, including during a change if endpoints could hide it. For a local edit, check internally unless an explicit test is needed. Stress relevant risks: responsive layout, alternative input, focus, reduced motion, missing assets, failure paths, or replay history. If a control disappears, identify a useful focus destination and fallback.
 
 ## 5. Check scope and deliver
 
-Compare the result with the request. Prioritize correctness, safety, accessibility, and explicit constraints over novelty. Remove unrequested features, waits, and workflow changes. Keep interchangeable techniques optional. Require only the requested deliverables: a proposed stack, dependency, file format, or preview harness is a suggestion, not an extra condition of acceptance. Recheck only affected states after a correction. Stop when further detail would not improve the experience or its verification.
+Preserve effective structure when refining. Otherwise follow the reader's eye, the user's task, or the sequence of events. State shared rules once. Cut restatements; spend detail on decisions that change the experience or how to verify it.
+
+Check against the request. Prioritize correctness, safety, accessibility, and explicit constraints over novelty. Remove unrequested features, waits, and workflow changes. Keep interchangeable techniques optional. Require only the requested deliverables: a proposed stack, dependency, file format, or preview harness is a suggestion, not an extra condition of acceptance. Recheck only affected states after a correction.
 
 Use the user's language and requested format. Otherwise:
 

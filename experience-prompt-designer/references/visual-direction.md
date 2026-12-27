@@ -13,6 +13,10 @@ Use when drafting a prompt with open visual choices. Explore only the dimensions
 
 Look closely at the moment the user cares about. What does an experienced user notice, compare, anticipate, or try to keep track of? Where is the tension: seeing a subtle change without losing the whole, feeling progress during a wait, or making a powerful action feel safe? Treat the answer as a source of design ideas.
 
+Before adding a separate indicator, ask what the product creates, compares, or changes. Can a property of that object make the work visible? In an audio trim tool, keeping the chosen waveform segment at full contrast while the excluded ends recede can explain both the edit and the eventual result. If the object cannot express the relevant fact, use a direct label or control. A visual metaphor can illustrate a process; it is not evidence of real progress.
+
+For a sequence, try giving one recognizable feature different jobs. A line might trace a path, mark a crossing, then remain as the recorded route. Vary its behavior with meaning, not just for variety. Consider the last frame too: which trace helps the user recognize what changed? Keep a plain treatment if it makes the task clearer.
+
 If the obvious treatment feels flat, borrow a working principle from a neighboring practice. A printmaker aligns successive proofs to reveal a tiny difference; a musician anticipates an entrance from a pickup beat. Translate the principle into what stays fixed, what changes, or when a cue appears. The interface need not resemble a print shop or a musical instrument.
 
 Try variations on the detail itself. What if the information appeared at the point of action instead of in a separate message? What if spacing or a change in wording carried the effect instead of animation? Imagine using each version at real speed with representative content. Choose the one that best delivers the intended feeling or makes the task clearer. Keep this exploration internal unless the user requests options.
