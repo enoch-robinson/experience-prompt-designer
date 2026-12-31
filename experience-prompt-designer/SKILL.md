@@ -53,7 +53,7 @@ For self-contained wording, exclusions, consistency checks, and ordinary state c
 - [SVG and Canvas](references/techniques/svg-canvas.md): paths, waveforms, or drawing resolution.
 - [Three.js](references/techniques/threejs.md): framing, lighting, picking, or scene resources.
 - [Shaders](references/techniques/shaders.md): distortion, refraction, or shading.
-- [Rendering performance](references/techniques/rendering-performance.md): lag, frame pacing, or idle work.
+- [Rendering performance](references/techniques/rendering-performance.md): lag, frame pacing, idle work, or a material risk from the proposed design itself, such as sustained rendering, costly first use, or accumulating resources.
 - [Experience techniques](references/experience-techniques.md): choosing between mechanisms or fallbacks for progress, continuity, scrolling, deformation, responsive space, or repeatable capture.
 
 ## 4. Trace the experience
@@ -63,12 +63,14 @@ For a new brief, open with the deliverable and a defining idea that guides later
 - **Translate intent into evidence:** When a subjective quality carries a design decision, keep the useful imagery and ground it in a state, behavior, or relationship the audience can observe. What would distinguish the intended experience from a plausible miss? Use that difference, not arbitrary numbers or technical jargon.
 - **View:** Which object or relationship leads, and what stays stable around it? Make the view reproducible through scale, placement, hierarchy, typography, color roles, imagery, and plausible content where they matter. When free to invent, can the main action change a relationship specific to the subject? Let the most important moment stand out and keep its result legible.
 - **Action:** Follow each requested trigger through immediate feedback to the settled result. What changed, what remains visible and usable, and what survives interruption, return, or recovery? Distinguish simulated feedback from confirmed results.
-- **Mechanism:** What input, event, data, or clock drives each change? Group responses that share a cause. When control passes between the user and the system, say when and from what state. Include essential units, timing, overlaps, limits, and reset. Pair scripted beats with their rendering instructions. Prefer the simplest workable rule in the existing stack; use a formula when clearer. Verify version-sensitive facts or disclose uncertainty.
+- **Mechanism:** What input, event, data, or clock drives each change? Group responses that share a cause. When control passes between the user and the system, say when and from what state. Include essential units, timing, overlaps, limits, and reset. Pair scripted beats with their rendering instructions. Prefer the simplest rule in the existing stack that preserves the design; use a formula when clearer. Verify version-sensitive facts or disclose uncertainty.
 - **Acceptance:** Walk through the defining moment with actual labels, values, and timing. For a buildable brief, give an observable check that catches a plausible failure, including during a change if endpoints could hide it. For a local edit, check internally unless an explicit test is needed. Stress relevant risks: responsive layout, alternative input, focus, reduced motion, missing assets, failure paths, or replay history. If a control disappears, identify a useful focus destination and fallback.
 
 ## 5. Check scope and deliver
 
 Preserve effective structure when refining. Otherwise follow the reader's eye or the user's task. State shared rules once.
+
+Lead with the design. When runtime cost puts a build at risk, add a brief safeguard to the affected action: what can stop, be reused, or scale back while the defining detail holds? Otherwise keep that judgment internal. Unless requested, skip standalone optimization sections, prescribed resource architectures, and benchmarking checklists.
 
 Check against the request. Prioritize correctness, safety, accessibility, and explicit constraints over novelty. Remove unrequested features, waits, and workflow changes. Keep interchangeable techniques optional. Require only the requested deliverables: a proposed stack, dependency, file format, or preview harness is a suggestion, not an extra condition of acceptance. Recheck only affected states after a correction.
 

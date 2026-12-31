@@ -3,6 +3,7 @@
 Start with the simplest mechanism in the existing stack that preserves the defining relationship. A fixed dial can use ordinary pointer input even when its face is rendered in 3D. Add spatial picking only if the hit depends on scene geometry.
 
 - Prefer a native control, layout rule, or direct mapping from input or time. Add measurement, retained state, or simulation only for a result the simpler path cannot reproduce.
+- Compare alternatives at the defining moment. If a moving shadow only needs to convey contact, a soft shape that tightens as the object lands may suffice; if it must wrap across uneven terrain, the difference matters.
 - Before accelerating work, remove unnecessary updates, reuse unchanged results, and limit the affected objects or pixels. Justify a new dependency, worker, or rendering pass by a required capability or measured bottleneck, including its setup and transfer costs.
 
 Apply the interaction, fallback, and verification principles across platforms. Browser APIs, DOM, and CSS below are Web examples. For a native app, use its existing layout, rendering, input, focus, and accessibility systems. If the platform is open, describe the behavior independently of any proposed stack.
