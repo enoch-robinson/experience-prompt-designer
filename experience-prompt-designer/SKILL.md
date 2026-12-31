@@ -37,13 +37,13 @@ For self-contained wording, exclusions, consistency checks, and ordinary state c
 **Deliverable.** For a full page, sequence, or workflow, read the applicable contract when drafting or reviewing. For mixed work, apply each to its part. For a local change, consult one only if its constraints matter.
 
 - [Product reel](references/product-reel.md): scripted beats, capture, export, or looping.
-- [Interactive prototype](references/interactive-prototype.md): concept sites, marketing pages, exploratory interactions, and simulation boundaries.
+- [Interactive prototype](references/interactive-prototype.md): concept sites, marketing pages, exploratory interactions, simulation boundaries, and prototype tuning.
 - [Production interface](references/production-interface.md): operational workflows, real data, permissions, or failure recovery.
 
 **Design.** Choose by the decision still open:
 
-- [Visual direction](references/visual-direction.md): invent the composition or a distinctive behavior grounded in the subject.
-- [Interaction composition](references/interaction-composition.md): coordinate layered disclosure, objects changing form, linked views, phased activity, or different outcomes after returning.
+- [Visual direction](references/visual-direction.md): turn the subject into a composition or action, show how a material behaves, or choose where to concentrate attention.
+- [Interaction composition](references/interaction-composition.md): coordinate layers, transforming objects, linked views, shared input, control handoffs, sound or haptics, and outcomes after returning.
 - [Prompt craft](references/prompt-craft.md): translate ambiguous qualities into observable cues, calibrate detail for the audience, or organize complex sections and exclusions.
 
 **Mechanism.** Start with the intended visible relationship, then consult the matching note if needed. Use native platform conventions for native apps; keep an open stack open.
@@ -61,9 +61,9 @@ For self-contained wording, exclusions, consistency checks, and ordinary state c
 For a new brief, open with the deliverable and a defining idea that guides later choices: what the audience should see, understand, or change about the subject. In a review, find material gaps without redesigning. Use these questions internally, not as required headings:
 
 - **Translate intent into evidence:** When a subjective quality carries a design decision, keep the useful imagery and ground it in a state, behavior, or relationship the audience can observe. What would distinguish the intended experience from a plausible miss? Use that difference, not arbitrary numbers or technical jargon.
-- **View:** Which object or relationship leads, and what stays stable around it? Make the view reproducible through scale, placement, hierarchy, typography, color roles, imagery, and plausible content where they matter. In open work, let a detail of the subject carry the idea before adding a feature.
+- **View:** Which object or relationship leads, and what stays stable around it? Make the view reproducible through scale, placement, hierarchy, typography, color roles, imagery, and plausible content where they matter. When free to invent, can the main action change a relationship specific to the subject? Let the most important moment stand out and keep its result legible.
 - **Action:** Follow each requested trigger through immediate feedback to the settled result. What changed, what remains visible and usable, and what survives interruption, return, or recovery? Distinguish simulated feedback from confirmed results.
-- **Mechanism:** Connect input, events, data, or time to state or geometry. Describe related visual, textual, and control changes together, including essential units, timing, overlaps, limits, and reset. Pair scripted beats with their rendering instructions. Prefer the simplest workable rule in the existing stack; use a formula when clearer. Verify version-sensitive facts or disclose uncertainty.
+- **Mechanism:** What input, event, data, or clock drives each change? Group responses that share a cause. When control passes between the user and the system, say when and from what state. Include essential units, timing, overlaps, limits, and reset. Pair scripted beats with their rendering instructions. Prefer the simplest workable rule in the existing stack; use a formula when clearer. Verify version-sensitive facts or disclose uncertainty.
 - **Acceptance:** Walk through the defining moment with actual labels, values, and timing. For a buildable brief, give an observable check that catches a plausible failure, including during a change if endpoints could hide it. For a local edit, check internally unless an explicit test is needed. Stress relevant risks: responsive layout, alternative input, focus, reduced motion, missing assets, failure paths, or replay history. If a control disappears, identify a useful focus destination and fallback.
 
 ## 5. Check scope and deliver

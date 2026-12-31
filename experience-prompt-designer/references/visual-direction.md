@@ -13,6 +13,8 @@ Use when drafting a prompt with open visual choices. Explore only the dimensions
 
 Look closely at the moment the user cares about. What does an experienced user notice, compare, anticipate, or try to keep track of? Where is the tension: seeing a subtle change without losing the whole, feeling progress during a wait, or making a powerful action feel safe? Treat the answer as a source of design ideas.
 
+When invited to invent an interaction, look for a relationship the user can change through the task itself. What is out of place, hidden, or not yet connected? For a split-flap departure board, choosing a destination might turn the scattered letters into the selected city's name. The letters now carry the choice. If the interaction adds a puzzle to a routine task, keep the familiar control and express the idea in its feedback instead.
+
 Before adding a separate indicator, ask what the product creates, compares, or changes. Can a property of that object make the work visible? In an audio trim tool, keeping the chosen waveform segment at full contrast while the excluded ends recede can explain both the edit and the eventual result. If the object cannot express the relevant fact, use a direct label or control. A visual metaphor can illustrate a process; it is not evidence of real progress.
 
 For a sequence, try giving one recognizable feature different jobs. A line might trace a path, mark a crossing, then remain as the recorded route. Vary its behavior with meaning, not just for variety. Consider the last frame too: which trace helps the user recognize what changed? Keep a plain treatment if it makes the task clearer.
@@ -29,9 +31,15 @@ For production work, apply the same creative judgment to the normal task: articu
 
 For interactions, select motion by purpose and frequency: high-frequency actions and focus feedback should respond immediately; occasional transitions may clarify origin and state, while scripted reels can use richer choreography. When gestures matter, distinguish direct manipulation from decorative pointer-following and allow interruption. Preserve usable feedback with reduced motion. Avoid inventing fixed durations or animation effects where the task does not support them.
 
+## Make a material readable
+
+When a material matters, choose a cue that distinguishes it from a flat imitation. Compare two positions or contact conditions: what changes in the edge, reflection, deformation, or shadow, and what stays fixed? As a hinged lid lifts, the hinge stays seated, a strip of light travels across the bevel, and the shadow separates most at the free edge. In a still, pick the angle that reveals the gap. Ask for the visible relationship; leave the rendering method open unless constrained.
+
 ## Carry the idea through the details
 
 Choose what leads and what supports it. Make type, materials, icon shapes, movement, and wording feel related through a shared quality, not identical styling. In an existing product, draw that quality from its own design language. If two effects compete for the same glance, quiet one or give it a different moment. Use contrast deliberately to signal a change of meaning.
+
+Choose where the strongest contrast or movement belongs. If the point is a precise fit, let the edges meet visibly before any celebration; if it is a comparison, keep both samples steady when the difference appears. Check that the lead-in does not upstage the action and the aftermath leaves its result readable. A frequent action may need only a quiet confirmation.
 
 Look just before and after the obvious highlight. What tells someone where to act? What first confirms their action? What remains when the transition ends? For example, a dropped file can settle into its upload row with its name still in place; a retry can keep that same row rather than making the person find the file again. Choose details that preserve orientation, remove doubt, or reward attention. For a static composition, follow the eye from the first impression to the detail that rewards a closer look.
 
